@@ -1,13 +1,14 @@
 {
   "manifest_version": 3,
-  "name": "Auto Refresh Hourly",
-  "version": "1.0",
-  "description": "Uppdaterar automatiskt sidan varje timme.",
+  "name": "Auto Refresh Hourly + Fullscreen",
+  "version": "1.1",
+  "description": "Uppdaterar automatiskt sidan varje timme och växlar till helskärm.",
   "permissions": ["tabs", "alarms", "scripting"],
   "background": {
     "service_worker": "background.js"
   },
   "action": {
-    "default_title": "Auto Refresh Hourly"
-  }
+    "default_title": "Auto Refresh Hourly + Fullscreen"
+  },
+  "host_permissions": ["<all_urls>"]
 }
